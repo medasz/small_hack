@@ -7,4 +7,7 @@
 
 
 
-ms06040复现在以下平台：`Microsoft Windows2000 5.00.2195Service Pack 4`
+ms06040复现在以下平台：`Microsoft Windows2000 5.00.2195 Service Pack 4`，`Microsoft Windows XP Professional 版本2002 Service Pack 1`
+
+
+出现的乱码是因为编码问题转成`GB2312`
