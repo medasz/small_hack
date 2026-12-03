@@ -1,0 +1,38 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 10.00
+# Visual Studio 2008
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "Loader", "Loader\Loader.vcproj", "{4F4EC091-EDE9-4122-8B28-83739EE6500F}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "Dll", "Dll\Dll.vcproj", "{18C290BF-CF30-4597-8E80-008841685840}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "Client", "Client\Client.vcproj", "{25838A2D-2604-4711-A750-DA60EED92065}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "Server", "Server\Server.vcproj", "{95FE1740-0D8C-4E37-ADD6-9EBCFF8C6636}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Win32 = Debug|Win32
+		Release|Win32 = Release|Win32
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{4F4EC091-EDE9-4122-8B28-83739EE6500F}.Debug|Win32.ActiveCfg = Debug|Win32
+		{4F4EC091-EDE9-4122-8B28-83739EE6500F}.Debug|Win32.Build.0 = Debug|Win32
+		{4F4EC091-EDE9-4122-8B28-83739EE6500F}.Release|Win32.ActiveCfg = Release|Win32
+		{4F4EC091-EDE9-4122-8B28-83739EE6500F}.Release|Win32.Build.0 = Release|Win32
+		{18C290BF-CF30-4597-8E80-008841685840}.Debug|Win32.ActiveCfg = Debug|Win32
+		{18C290BF-CF30-4597-8E80-008841685840}.Debug|Win32.Build.0 = Debug|Win32
+		{18C290BF-CF30-4597-8E80-008841685840}.Release|Win32.ActiveCfg = Release|Win32
+		{18C290BF-CF30-4597-8E80-008841685840}.Release|Win32.Build.0 = Release|Win32
+		{25838A2D-2604-4711-A750-DA60EED92065}.Debug|Win32.ActiveCfg = Debug|Win32
+		{25838A2D-2604-4711-A750-DA60EED92065}.Debug|Win32.Build.0 = Debug|Win32
+		{25838A2D-2604-4711-A750-DA60EED92065}.Release|Win32.ActiveCfg = Release|Win32
+		{25838A2D-2604-4711-A750-DA60EED92065}.Release|Win32.Build.0 = Release|Win32
+		{95FE1740-0D8C-4E37-ADD6-9EBCFF8C6636}.Debug|Win32.ActiveCfg = Debug|Win32
+		{95FE1740-0D8C-4E37-ADD6-9EBCFF8C6636}.Debug|Win32.Build.0 = Debug|Win32
+		{95FE1740-0D8C-4E37-ADD6-9EBCFF8C6636}.Release|Win32.ActiveCfg = Release|Win32
+		{95FE1740-0D8C-4E37-ADD6-9EBCFF8C6636}.Release|Win32.Build.0 = Release|Win32
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal
