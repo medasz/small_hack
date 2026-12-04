@@ -7,7 +7,7 @@
 
 
 
-ms06040复现在以下平台：`Microsoft Windows2000 5.00.2195 Service Pack 4`，`Microsoft Windows XP Professional 版本2002 Service Pack 1`
+ms06040复现在以下平台：`Microsoft Windows2000 5.00.2195 Service Pack 4`
 
 
 BackDoor在windows 7 32位专业版，原始套接字需要管理员权限
